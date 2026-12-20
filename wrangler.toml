@@ -1,0 +1,9 @@
+name = "aleksadi-shop"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./"
+not_found_handling = "404-page"
+
+# Включете след като tapicerskiuslugi.bg е добавен в Cloudflare (вижте README):
+# routes = [{ pattern = "shop.tapicerskiuslugi.bg", custom_domain = true }]
